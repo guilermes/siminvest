@@ -1,5 +1,11 @@
 # Status — 2026-12-08
 
+## S0-03 — Backend Spring Boot inicializado
+
+- API em `apps/api/` com Spring Boot 4.2.0, Java 21 e Spring Web MVC. O pacote base é `io.github.guilermes.siminvest`.
+- Maven Wrapper fixado em 3.10.2. `./mvnw clean verify` passou e gerou o JAR executável.
+- O mantenedor executou o JAR localmente. O Tomcat iniciou na porta 8080 e `GET /` retornou HTTP 404, conforme esperado para um caminho sem rota.
+
 ## S0-02 — Estrutura do monorepo concluída
 
 - `apps/api/`, `apps/web/` e `infrastructure/` têm arquivos README que registram a responsabilidade de cada diretório e os mantêm no Git. A documentação do projeto continua em `docs/`.
@@ -16,4 +22,4 @@
 
 ## Próximo passo
 
-S0-03 — Inicializar o backend Spring Boot em `apps/api/`, gerar o Maven Wrapper e validar o build inicial com Java 21.
+S0-04 — Configurar PostgreSQL e Docker Compose para desenvolvimento local.
