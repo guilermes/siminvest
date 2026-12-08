@@ -1,5 +1,11 @@
 # Status — 2026-12-08
 
+## S0-04 — PostgreSQL local configurado
+
+- O serviço `db` usa PostgreSQL 17 via Docker Compose, volume nomeado `postgres_data` e porta `5433` no host, restrita a `127.0.0.1`.
+- `docker compose config --quiet` passou. O mantenedor confirmou que o serviço iniciou e que a conexão TCP com o banco `siminvest` funcionou.
+- O mantenedor recriou o contêiner e recuperou o registro de teste gravado antes da recriação. A tabela de verificação foi removida ao fim do teste.
+
 ## S0-03 — Backend Spring Boot inicializado
 
 - API em `apps/api/` com Spring Boot 4.2.0, Java 21 e Spring Web MVC. O pacote base é `io.github.guilermes.siminvest`.
@@ -22,4 +28,4 @@
 
 ## Próximo passo
 
-S0-04 — Configurar PostgreSQL e Docker Compose para desenvolvimento local.
+S0-05 — Conectar o Spring Boot ao PostgreSQL local e configurar migrações versionadas com Flyway.

@@ -13,7 +13,7 @@ Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, Po
 | 007 | Java 21 LTS | Aprovado |
 | 008 | REST versionada | Proposto |
 | 009 | BigDecimal | Proposto |
-| 010 | Docker local | Proposto |
+| [010](010-local-postgresql-with-docker-compose.md) | PostgreSQL local com Docker Compose | Aprovado |
 | 011 | Strategy Pattern | Proposto |
 | 012 | GitHub Actions | Proposto |
 | 013 | Tailwind + shadcn/ui | Aprovado |
