@@ -1,0 +1,25 @@
+# Architecture Decision Records
+
+Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, PostgreSQL, monólito modular, monorepo, Tailwind/shadcn, sessão segura Spring Security, AWS, MVP renda fixa/juros compostos e GitHub público.
+
+| ADR | Decisão | Estado |
+|---|---|---|
+| 001 | React | Aprovado |
+| 002 | Java/Spring Boot | Aprovado |
+| 003 | PostgreSQL | Aprovado |
+| 004 | Monólito modular | Aprovado |
+| 005 | Monorepo | Aprovado |
+| 006 | Clean Architecture | Proposto |
+| 007 | Java 21 LTS | Aprovado |
+| 008 | REST versionada | Proposto |
+| 009 | BigDecimal | Proposto |
+| 010 | Docker local | Proposto |
+| 011 | Strategy Pattern | Proposto |
+| 012 | GitHub Actions | Proposto |
+| 013 | Tailwind + shadcn/ui | Aprovado |
+| 014 | Sessão segura Spring Security | Aprovado |
+| 015 | AWS | Aprovado |
+| 016 | MVP renda fixa e juros compostos | Aprovado |
+| 017 | GitHub público | Aprovado |
+
+Para novas decisões, criar arquivo numerado com contexto, alternativas, decisão, consequências, status e data. Não transformar propostas em aprovações sem confirmação.
