@@ -15,7 +15,7 @@ V2: carteira virtual, renda variável, metas, aposentadoria, relatórios. V3: an
 
 ## Sprint 0 — backlog
 - [x] S0-01 Preparar ambiente
-- [ ] S0-02 Criar monorepo e Git
+- [x] S0-02 Criar monorepo e Git
 - [ ] S0-03 Inicializar Spring Boot
 - [ ] S0-04 PostgreSQL e Docker Compose
 - [ ] S0-05 Flyway e persistência

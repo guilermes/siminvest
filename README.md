@@ -6,7 +6,18 @@ Stack aprovada: React, Java 21 / Spring Boot, PostgreSQL, Tailwind CSS / shadcn/
 
 ## Estado atual
 
-Ambiente de desenvolvimento preparado na S0-01. A criação da estrutura do monorepo é a próxima tarefa. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
+Ambiente e estrutura do monorepo preparados. A próxima tarefa é inicializar o backend Spring Boot na S0-03. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
+
+## Estrutura do monorepo
+
+| Diretório | Responsabilidade |
+| --- | --- |
+| [`apps/api/`](apps/api/) | Backend em Java 21 e Spring Boot |
+| [`apps/web/`](apps/web/) | Interface em React |
+| [`infrastructure/`](infrastructure/) | Configurações de apoio aos ambientes |
+| [`docs/`](docs/) | Arquitetura, decisões, requisitos e acompanhamento |
+
+A API e a interface compartilham o histórico Git. Cada aplicação terá seu próprio processo de build.
 
 ## Desenvolvimento
 
