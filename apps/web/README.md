@@ -22,4 +22,10 @@ corepack pnpm build
 
 O lint verifica o código. O build valida os tipos e gera os arquivos estáticos em `dist/`.
 
+## Estilos e componentes
+
+O Tailwind é carregado pelo plugin do Vite. Os tokens do tema Nova estão em `src/index.css`. O `components.json` configura o shadcn/ui com Base UI e direciona os componentes para `src/shared/ui/`.
+
+O alias `@/` aponta para `src/`. A CLI usa o `tsconfig.json` para localizar onde gerar os arquivos. O TypeScript lê o mesmo mapeamento em `tsconfig.app.json`, e o Vite usa o alias em `vite.config.ts` ao resolver os imports.
+
 [Arquitetura](../../docs/ARCHITECTURE.md) · [Stack](../../docs/TECH_STACK.md)

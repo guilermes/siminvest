@@ -29,6 +29,11 @@ React; Java 21 LTS; Spring Boot; PostgreSQL; Tailwind CSS + shadcn/ui; Spring Se
 - TypeScript 6.0.3 é a versão estável mais recente suportada pelo typescript-eslint 8.75.0, que declara suporte a versões abaixo de 6.1. Os tipos do Node estão em 24.19.4, na linha 24 do runtime.
 - O pnpm registra as versões resolvidas em `apps/web/pnpm-lock.yaml`.
 
+## Estilos e componentes validados na S0-07
+
+- Tailwind CSS 4.3.5 com `@tailwindcss/vite` 4.3.5. Os tokens do tema são definidos no CSS global do frontend.
+- shadcn/ui com CLI 4.24.1, Base UI 1.9.0 e preset Nova. Componentes gerados ficam em `apps/web/src/shared/ui/`. [ADR 013](adr/013-tailwind-and-shadcn-ui.md)
+
 ## Complementar proposta (validar antes de instalar)
 - Web: React Router, TanStack Query, React Hook Form, Zod, Recharts, Zustand se necessário, Vitest, Testing Library, Playwright, Prettier.
 - API: Data JPA, Hibernate, Bean Validation, Springdoc OpenAPI, Actuator, JUnit, Mockito, Testcontainers, ArchUnit, Spring Modulith opcional.

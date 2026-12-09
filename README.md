@@ -6,7 +6,7 @@ Stack aprovada: React, Java 21 / Spring Boot, PostgreSQL, Tailwind CSS / shadcn/
 
 ## Estado atual
 
-O backend Spring Boot conecta ao PostgreSQL local e valida as migrações com Flyway. A interface React tem uma tela inicial em português. A próxima tarefa é configurar Tailwind CSS e shadcn/ui na S0-07. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
+O backend Spring Boot conecta ao PostgreSQL local e valida as migrações com Flyway. A tela inicial em português usa Tailwind CSS e shadcn/ui. A próxima tarefa é conectar o frontend à API na S0-08. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
 
 ## Estrutura do monorepo
 

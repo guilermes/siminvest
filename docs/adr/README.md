@@ -16,7 +16,7 @@ Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, Po
 | [010](010-local-postgresql-with-docker-compose.md) | PostgreSQL local com Docker Compose | Aprovado |
 | 011 | Strategy Pattern | Proposto |
 | 012 | GitHub Actions | Proposto |
-| 013 | Tailwind + shadcn/ui | Aprovado |
+| [013](013-tailwind-and-shadcn-ui.md) | Tailwind CSS e shadcn/ui | Aprovado |
 | 014 | Sessão segura Spring Security | Aprovado |
 | 015 | AWS | Aprovado |
 | 016 | MVP renda fixa e juros compostos | Aprovado |

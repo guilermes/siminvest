@@ -1,5 +1,11 @@
 # Status — 2026-12-09
 
+## S0-07 — Tailwind CSS e shadcn/ui integrados
+
+- Tailwind CSS 4.3.5 integrado ao Vite. O shadcn/ui usa Base UI e o tema Nova, com o botão compartilhado em `apps/web/src/shared/ui/`.
+- A CLI confirmou que o alias `@/` resolve os componentes e utilitários em `apps/web/src/shared/`. A instalação pelo lockfile, o lint e o build passaram.
+- No Brave, os estilos do Tailwind foram aplicados. O botão mostrou o escopo por clique e o ocultou com Enter, com visibilidade e `aria-expanded` sincronizados e sem erros de JavaScript.
+
 ## Revisão de dependências após a S0-06
 
 - Maven Central e npm consultados em 2026-12-09. Spring Boot 4.2.0 e as dependências do frontend já estavam nas versões estáveis mais recentes compatíveis com a configuração atual.
@@ -47,4 +53,4 @@
 
 ## Próximo passo
 
-S0-07 — Configurar Tailwind CSS e shadcn/ui em `apps/web/`.
+S0-08 — Conectar o frontend React à API Spring Boot.
