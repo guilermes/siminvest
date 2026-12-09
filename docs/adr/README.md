@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, PostgreSQL, monólito modular, monorepo, Tailwind/shadcn, sessão segura Spring Security, AWS, MVP renda fixa/juros compostos e GitHub público.
+Decisões aprovadas: React, Java/Spring Boot, PostgreSQL, monólito modular, monorepo, Tailwind/shadcn, sessão segura Spring Security, AWS, MVP renda fixa/juros compostos e GitHub público. Java 25 foi autorizado explicitamente em 2026-12-09.
 
 | ADR | Decisão | Estado |
 |---|---|---|
@@ -10,7 +10,8 @@ Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, Po
 | 004 | Monólito modular | Aprovado |
 | 005 | Monorepo | Aprovado |
 | 006 | Clean Architecture | Proposto |
-| 007 | Java 21 LTS | Aprovado |
+| 007 | Java 21 LTS | Substituído por ADR 020 |
+| 020 | Java 25 LTS | Aprovado |
 | 008 | REST versionada | Proposto |
 | 009 | BigDecimal | Proposto |
 | [010](010-local-postgresql-with-docker-compose.md) | PostgreSQL local com Docker Compose | Aprovado |

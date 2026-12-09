@@ -4,7 +4,7 @@ Leia `docs/PROJECT_CONTEXT.md`, `docs/ARCHITECTURE.md`, `docs/TECH_STACK.md`, `d
 
 - Responda em português brasileiro; use inglês para identificadores de código e commits.
 - O objetivo é aprendizagem profissional: explique decisões e comandos, trabalhe em passos pequenos e verificáveis. Não implemente todas as sprints de uma vez.
-- Stack aprovada: React, Java 21 LTS, Spring Boot, PostgreSQL, Tailwind CSS + shadcn/ui, monólito modular, monorepo, Spring Security com sessão em cookie seguro, AWS, GitHub público. MVP: renda fixa e juros compostos.
+- Stack aprovada: React, Java 25 LTS, Spring Boot, PostgreSQL, Tailwind CSS + shadcn/ui, monólito modular, monorepo, Spring Security com sessão em cookie seguro, AWS, GitHub público. MVP: renda fixa e juros compostos.
 - Não substitua decisões aprovadas sem autorização. Ferramentas complementares são propostas; confirme compatibilidade e versões antes de adotá-las.
 - Inspecione o repositório e ambiente antes de alterar arquivos. Preserve trabalho existente. Não presuma que comandos anteriores foram executados.
 - Mantenha regras financeiras independentes de frameworks; BigDecimal no Java e NUMERIC no PostgreSQL são padrões propostos. Documente arredondamento, unidades e premissas; não invente regras fiscais.

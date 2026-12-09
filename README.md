@@ -2,7 +2,7 @@
 
 Plataforma web educacional de simulação de investimentos brasileiros. Não realiza operações financeiras reais.
 
-Stack aprovada: React, Java 21 / Spring Boot, PostgreSQL, Tailwind CSS / shadcn/ui. Monólito modular em monorepo.
+Stack aprovada: React, Java 25 / Spring Boot, PostgreSQL, Tailwind CSS / shadcn/ui. Monólito modular em monorepo.
 
 ## Estado atual
 
@@ -12,7 +12,7 @@ O backend Spring Boot conecta ao PostgreSQL local e valida as migrações com Fl
 
 | Diretório | Responsabilidade |
 | --- | --- |
-| [`apps/api/`](apps/api/) | Backend em Java 21 e Spring Boot |
+| [`apps/api/`](apps/api/) | Backend em Java 25 e Spring Boot |
 | [`apps/web/`](apps/web/) | Interface em React |
 | [`infrastructure/`](infrastructure/) | Configurações de apoio aos ambientes |
 | [`docs/`](docs/) | Arquitetura, decisões, requisitos e acompanhamento |
@@ -21,7 +21,7 @@ A API e a interface compartilham o histórico Git. Cada aplicação terá seu pr
 
 ## Desenvolvimento
 
-Use Java 21, Node 24 via NVM, Corepack, Docker com Compose e Git. Na raiz do projeto, com o NVM carregado, verifique as ferramentas:
+Use Java 25, Node 24 via NVM, Corepack, Docker com Compose e Git. Na raiz do projeto, com o NVM carregado, verifique as ferramentas:
 
 ```bash
 nvm use

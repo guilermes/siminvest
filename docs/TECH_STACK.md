@@ -1,7 +1,7 @@
 # Stack
 
 ## Aprovada
-React; Java 21 LTS; Spring Boot; PostgreSQL; Tailwind CSS + shadcn/ui; Spring Security + sessão em cookie seguro; AWS; monorepo; monólito modular; GitHub público.
+React; Java 25 LTS; Spring Boot; PostgreSQL; Tailwind CSS + shadcn/ui; Spring Security + sessão em cookie seguro; AWS; monorepo; monólito modular; GitHub público.
 
 ## Ambiente local validado na S0-01
 
@@ -11,7 +11,7 @@ React; Java 21 LTS; Spring Boot; PostgreSQL; Tailwind CSS + shadcn/ui; Spring Se
 
 ## Backend validado na S0-03
 
-- Spring Boot 4.2.0 com Spring Framework 7.1.0, Spring Web MVC e Java 21.
+- Spring Boot 4.2.0 com Spring Framework 7.1.0, Spring Web MVC e Java 25.
 - Maven 3.10.2 via Maven Wrapper, versão fixada em `apps/api/.mvn/wrapper/maven-wrapper.properties`.
 
 ## Banco local validado na S0-04

@@ -1,6 +1,6 @@
 # API
 
-Backend do SimInvest em Java 21 e Spring Boot 4.2.0. O Maven Wrapper usa o Maven 3.10.2. A API usa Flyway 13.13.0 e o driver PostgreSQL JDBC 42.7.15.
+Backend do SimInvest em Java 25 e Spring Boot 4.2.0. O Maven Wrapper usa o Maven 3.10.2. A API usa Flyway 13.13.0 e o driver PostgreSQL JDBC 42.7.15.
 
 Prepare o `.env` conforme o [guia de infraestrutura local](../../infrastructure/README.md). Na raiz do repositório, suba o banco e rode o build com o perfil `local`:
 

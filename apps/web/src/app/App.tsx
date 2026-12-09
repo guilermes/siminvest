@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Button } from '@/shared/ui/button'
+import ApiStatus from './ApiStatus'
 
 export default function App() {
   const [showScope, setShowScope] = useState(false)
@@ -11,6 +12,9 @@ export default function App() {
         <p className="text-muted-foreground">
           Simulador educacional de investimentos brasileiros.
         </p>
+      </div>
+      <div>
+        <ApiStatus />
       </div>
 
       <Button

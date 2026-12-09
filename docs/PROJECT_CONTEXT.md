@@ -11,7 +11,7 @@ O usuário solicitou uma pesquisa de tecnologias requisitadas em vagas full-stac
 O usuário aprovou React + Java/Spring Boot + PostgreSQL e solicitou especificação. Foram propostos requisitos, modelo de dados, contratos REST, módulos e roadmap.
 
 ## 2026-12-08 — aprovação explícita
-> Versão do Java: Java 21 LTS
+> Versão do Java: Java 25 LTS (atualizado a partir de Java 21 em 2026-12-09)
 > Arquitetura: Monólito modular
 > Repositório: Monorepo
 > Interface: Tailwind CSS + shadcn/ui

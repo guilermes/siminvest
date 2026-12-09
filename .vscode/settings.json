@@ -1,4 +1,4 @@
 {
     "jdk.jdkhome":
-        "/usr/lib/jvm/java-21-openjdk-amd64",
+        "/home/guilherme/.jdk/jdk-25.0.2",
 }

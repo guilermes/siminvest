@@ -1,5 +1,14 @@
 # Status — 2026-12-09
 
+## Runtime Java 25 LTS atualizado
+
+- Upgrade autorizado explicitamente do Java 21 para Java 25. `apps/api/pom.xml` agora usa `<java.version>25</java.version>` e o VS Code aponta para JDK 25.0.2.
+- JDK 21 manteve o baseline: compilação e 1 teste passaram com PostgreSQL 17.12 no perfil `local`.
+- JDK 25.0.2 passou em `./mvnw clean test-compile -q` e `./mvnw clean test -q` no mesmo perfil. O teste de contexto carregou com Spring Boot 4.2.0, executou a migração Flyway V1 e passou com zero falhas ou erros.
+- A validação de CVEs não encontrou vulnerabilidades conhecidas para os artefatos diretos extraídos do Maven.
+- `HealthController.java` foi preservado sem alterações; o endpoint `/api/v1/health` não depende da versão do runtime.
+- Decisão registrada em [ADR 020](adr/020-java-25-lts.md).
+
 ## S0-07 — Tailwind CSS e shadcn/ui integrados
 
 - Tailwind CSS 4.3.5 integrado ao Vite. O shadcn/ui usa Base UI e o tema Nova, com o botão compartilhado em `apps/web/src/shared/ui/`.
