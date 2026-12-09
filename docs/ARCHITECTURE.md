@@ -19,7 +19,7 @@ Módulos complexos: domain (entidades, value objects, estratégias), application
 
 Front-end: src/app (providers, router, layouts), src/features/{auth,users,dashboard,investments,simulations,marketdata}, src/shared, src/assets. API em apps/api; web em apps/web; infrastructure/ e docs/ na raiz. Maven e pnpm independentes, sem necessidade de Turborepo.
 
-Sessão server-side com cookie seguro, CSRF e autorização por recurso. Preferir mesma origem por proxy. Estratégia de persistência de sessão e recuperação de senha ainda a definir. Não usar JWT por padrão.
+Sessão server-side com cookie seguro, CSRF e autorização por recurso. Em desenvolvimento, o Vite encaminha requisições relativas a `/api` para `127.0.0.1:8080`, mantendo a mesma origem no navegador. Estratégia de persistência de sessão e recuperação de senha ainda a definir. Não usar JWT por padrão. [ADR 021](adr/021-development-api-proxy-with-vite.md)
 
 Precisão: BigDecimal, NUMERIC, decimais como strings no JSON; política explícita de escala e arredondamento. Registrar premissas, datas, taxas, versão do motor e regras tributárias para reprodução.
 

@@ -21,7 +21,7 @@ V2: carteira virtual, renda variável, metas, aposentadoria, relatórios. V3: an
 - [x] S0-05 Flyway e persistência
 - [x] S0-06 Inicializar React
 - [x] S0-07 Tailwind e shadcn/ui
-- [ ] S0-08 Comunicação web/API
+- [x] S0-08 Comunicação web/API
 - [ ] S0-09 Testes iniciais
 - [ ] S0-10 GitHub Actions
 - [ ] S0-11 Documentação e ADRs

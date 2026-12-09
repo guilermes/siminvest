@@ -13,9 +13,8 @@ export default function App() {
           Simulador educacional de investimentos brasileiros.
         </p>
       </div>
-      <div>
-        <ApiStatus />
-      </div>
+
+      <ApiStatus />
 
       <Button
         type="button"

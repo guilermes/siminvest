@@ -24,5 +24,6 @@ Decisões aprovadas: React, Java/Spring Boot, PostgreSQL, monólito modular, mon
 | 017 | GitHub público | Aprovado |
 | [018](018-versioned-database-migrations-with-flyway.md) | Migrações versionadas com Flyway | Aprovado |
 | [019](019-react-frontend-with-vite.md) | Frontend React com TypeScript e Vite | Aprovado |
+| [021](021-development-api-proxy-with-vite.md) | Proxy da API no Vite em desenvolvimento | Aprovado |
 
 Para novas decisões, criar arquivo numerado com contexto, alternativas, decisão, consequências, status e data. Não transformar propostas em aprovações sem confirmação.

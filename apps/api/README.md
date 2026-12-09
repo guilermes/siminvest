@@ -20,7 +20,13 @@ docker compose up -d --wait db
 
 O bloco usa a porta publicada pelo Compose e passa a senha ao Maven por variável de ambiente. O teste de contexto usa o PostgreSQL local e valida as migrações.
 
-Para subir a API na porta `8080`, repita o bloco trocando `./mvnw clean verify` por `./mvnw spring-boot:run`. O caminho `/` retorna HTTP 404 até receber uma rota. Encerre o processo com `Ctrl+C`.
+Para subir a API na porta `8080`, repita o bloco trocando `./mvnw clean verify` por `./mvnw spring-boot:run`. Encerre o processo com `Ctrl+C`.
+
+Com a API em execução, `GET /api/v1/health` responde com HTTP 200 e `{"status":"UP"}`:
+
+```bash
+curl -fsS http://127.0.0.1:8080/api/v1/health
+```
 
 O Flyway procura scripts SQL em `src/main/resources/db/migration/`. A V1 verifica a execução de uma migração. Para mudanças posteriores, crie um arquivo com uma nova versão e mantenha os scripts já aplicados.
 

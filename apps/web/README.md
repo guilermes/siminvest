@@ -11,7 +11,9 @@ corepack pnpm install --frozen-lockfile
 corepack pnpm dev --host 127.0.0.1 --port 5173 --strictPort
 ```
 
-Abra `http://127.0.0.1:5173`. A tela inicial funciona com apenas o frontend em execução.
+Abra `http://127.0.0.1:5173`. Com a API na porta `8080`, a tela inicial mostra **API conectada**. Se o backend estiver desligado ao carregar a página, mostra **API indisponível**. [Instruções para subir a API](../api/README.md)
+
+O frontend chama `GET /api/v1/health` por um caminho relativo. O servidor de desenvolvimento do Vite encaminha `/api` para `127.0.0.1:8080`. [ADR 021](../../docs/adr/021-development-api-proxy-with-vite.md)
 
 Em `apps/web/`, rode as verificações:
 

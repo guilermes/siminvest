@@ -1,6 +1,12 @@
-# Contratos REST preliminares
+# Contratos REST
 
-Prefixo proposto: `/api/v1`. Erros Problem Details (RFC 9457). Contratos ainda não implementados.
+## Endpoint implementado
+
+`GET /api/v1/health` responde com HTTP 200 e `{"status":"UP"}`. A tela inicial usa esse endpoint para verificar se a API responde por HTTP.
+
+## Endpoints propostos
+
+Prefixo proposto para os endpoints abaixo: `/api/v1`. Formato de erro proposto: Problem Details (RFC 9457).
 
 | Método | Caminho relativo |
 |---|---|

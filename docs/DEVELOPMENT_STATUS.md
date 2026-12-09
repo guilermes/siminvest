@@ -1,5 +1,11 @@
 # Status — 2026-12-09
 
+## S0-08 — Frontend conectado à API
+
+- `GET /api/v1/health` respondeu com HTTP 200 e `{"status":"UP"}` diretamente no Spring Boot, na porta 8080, e pelo proxy do Vite, na porta 5173.
+- O Brave exibiu **API conectada** com o Spring Boot em execução e **API indisponível** após interromper a instância de verificação. Nesse segundo cenário, o proxy retornou HTTP 502.
+- O build da API passou com JDK 25.0.2 e um teste de contexto em PostgreSQL 17 temporário. A instalação do frontend pelo lockfile, o lint e o build passaram.
+
 ## Runtime Java 25 LTS atualizado
 
 - Upgrade autorizado explicitamente do Java 21 para Java 25. `apps/api/pom.xml` agora usa `<java.version>25</java.version>` e o VS Code aponta para JDK 25.0.2.
@@ -62,4 +68,4 @@
 
 ## Próximo passo
 
-S0-08 — Conectar o frontend React à API Spring Boot.
+S0-09 — Adicionar os testes iniciais da API e do frontend.
