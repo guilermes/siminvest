@@ -1,4 +1,23 @@
-# Status — 2026-12-08
+# Status — 2026-12-09
+
+## Revisão de dependências após a S0-06
+
+- Maven Central e npm consultados em 2026-12-09. Spring Boot 4.2.0 e as dependências do frontend já estavam nas versões estáveis mais recentes compatíveis com a configuração atual.
+- Atualizados Flyway para 13.13.0, PostgreSQL JDBC para 42.7.15 e Mockito para 5.25.0. O build da API e o teste de contexto passaram em PostgreSQL 17.12. O Flyway aplicou a V1 em banco vazio e preservou o registro e o checksum em um banco migrado pela versão anterior.
+- A instalação pelo lockfile, o lint e o build do frontend passaram novamente.
+
+## S0-06 — Interface React inicializada
+
+- Frontend em `apps/web/` com React 19.3.1, Vite 8.4.2, TypeScript 6.0.3 e ESLint 10.16.0. O lockfile está em `apps/web/pnpm-lock.yaml`.
+- A instalação com `--frozen-lockfile`, o lint e o build passaram com Node 24 e pnpm 10.34.9. O build gerou `apps/web/dist/index.html`.
+- O Vite respondeu HTTP 200 em `127.0.0.1:5173`. O Brave renderizou a tela inicial em português com o título SimInvest, sem exceções ou erros de console.
+
+## S0-05 — Spring Boot conectado ao PostgreSQL com Flyway
+
+- O perfil `local` usa o PostgreSQL do Docker Compose e recebe a senha por variável de ambiente.
+- A migração `V1__verify_migration_setup.sql` executa `SELECT 1` para validar a execução e o registro de migrações. O mantenedor confirmou a aplicação bem-sucedida da V1.
+- Uma nova inicialização validou a V1 e deixou intacto o único registro, com o mesmo checksum, em `flyway_schema_history`.
+- `./mvnw clean verify` passou com o perfil `local` e PostgreSQL 17.12. O teste de contexto passou com zero falhas ou erros e o JAR foi gerado. Nessa etapa, o teste depende do banco do Compose.
 
 ## S0-04 — PostgreSQL local configurado
 
@@ -28,4 +47,4 @@
 
 ## Próximo passo
 
-S0-05 — Conectar o Spring Boot ao PostgreSQL local e configurar migrações versionadas com Flyway.
+S0-07 — Configurar Tailwind CSS e shadcn/ui em `apps/web/`.

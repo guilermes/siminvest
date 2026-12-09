@@ -21,5 +21,7 @@ Decisões aprovadas explicitamente em 2026-12-08: React, Java 21/Spring Boot, Po
 | 015 | AWS | Aprovado |
 | 016 | MVP renda fixa e juros compostos | Aprovado |
 | 017 | GitHub público | Aprovado |
+| [018](018-versioned-database-migrations-with-flyway.md) | Migrações versionadas com Flyway | Aprovado |
+| [019](019-react-frontend-with-vite.md) | Frontend React com TypeScript e Vite | Aprovado |
 
 Para novas decisões, criar arquivo numerado com contexto, alternativas, decisão, consequências, status e data. Não transformar propostas em aprovações sem confirmação.

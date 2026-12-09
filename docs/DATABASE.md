@@ -14,4 +14,6 @@ Não é uma migração SQL pronta. Tipos, constraints, índices e normalização
 
 Relações 1:N: users → simulations → simulation_scenarios → simulation_projections; investment_types → simulation_scenarios; economic_indicators → indicator_history.
 
-Propostas: UUID para recursos públicos, NUMERIC para decimais, TIMESTAMPTZ para auditoria, Flyway, unicidade de e-mail e de indicador/data, índices nas FKs. Definir exclusão de conta, retenção, snapshots, versão do motor e persistência de sessões antes das migrações correspondentes. Não usar Hibernate para alterar schema em produção.
+As mudanças de esquema serão executadas pelo Flyway com scripts SQL versionados. [ADR 018](adr/018-versioned-database-migrations-with-flyway.md)
+
+Propostas: UUID para recursos públicos, NUMERIC para decimais, TIMESTAMPTZ para auditoria, unicidade de e-mail e de indicador/data, índices nas FKs. Definir exclusão de conta, retenção, snapshots, versão do motor e persistência de sessões antes das migrações correspondentes. Não usar Hibernate para alterar schema em produção.

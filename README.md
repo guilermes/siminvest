@@ -6,7 +6,7 @@ Stack aprovada: React, Java 21 / Spring Boot, PostgreSQL, Tailwind CSS / shadcn/
 
 ## Estado atual
 
-O backend Spring Boot foi inicializado e o PostgreSQL local está configurado com Docker Compose. A próxima tarefa é integrar a API ao banco e adicionar migrações com Flyway na S0-05. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
+O backend Spring Boot conecta ao PostgreSQL local e valida as migrações com Flyway. A interface React tem uma tela inicial em português. A próxima tarefa é configurar Tailwind CSS e shadcn/ui na S0-07. Consulte o [status](docs/DEVELOPMENT_STATUS.md), a [arquitetura](docs/ARCHITECTURE.md) e o [roadmap](docs/ROADMAP.md).
 
 ## Estrutura do monorepo
 
@@ -32,7 +32,11 @@ docker compose version
 docker info --format '{{.ServerVersion}}'
 ```
 
-O `.nvmrc` seleciona a linha 24 do Node. O Corepack usa a versão do pnpm definida no `package.json` e a baixa na primeira execução, se necessário. Para compilar e executar o backend, consulte o [README da API](apps/api/README.md). Para iniciar o PostgreSQL, consulte o [guia de infraestrutura local](infrastructure/README.md).
+O `.nvmrc` seleciona a linha 24 do Node. O Corepack usa a versão do pnpm definida no `package.json` e a baixa na primeira execução, se necessário.
+
+- [Executar o frontend](apps/web/README.md)
+- [Compilar e executar a API](apps/api/README.md)
+- [Iniciar o PostgreSQL local](infrastructure/README.md)
 
 Agentes devem ler [AGENTS.md](AGENTS.md).
 
